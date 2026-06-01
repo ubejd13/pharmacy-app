@@ -1,0 +1,58 @@
+import { Testimonial } from '../types';
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 1,
+    name: 'Sarah Mitchell',
+    role: 'Regular Customer',
+    content: 'PharmaPlus has completely transformed how I manage my family\'s health needs. The product quality is exceptional, and their knowledgeable team is always ready to help. I\'ve been a loyal customer for over 3 years now.',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face',
+    location: 'New York, NY',
+  },
+  {
+    id: 2,
+    name: 'Dr. James Thompson',
+    role: 'General Practitioner',
+    content: 'I regularly recommend PharmaPlus to my patients. Their pharmaceutical-grade supplements and transparent ingredient sourcing give me confidence in recommending their products. The staff\'s pharmacological knowledge is impressive.',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=100&h=100&fit=crop&crop=face',
+    location: 'Boston, MA',
+  },
+  {
+    id: 3,
+    name: 'Maria Rodriguez',
+    role: 'Wellness Coach',
+    content: 'As a wellness coach, I\'m very particular about the supplements I recommend to clients. PharmaPlus consistently delivers products with clean labels, third-party testing, and excellent bioavailability. My go-to source!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop&crop=face',
+    location: 'Los Angeles, CA',
+  },
+  {
+    id: 4,
+    name: 'Robert Chen',
+    role: 'Healthcare Professional',
+    content: 'The quality standards at PharmaPlus are unmatched. Their commitment to GMP-certified manufacturing and rigorous quality control means I can trust every product they carry. Fast shipping and excellent customer service too.',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
+    location: 'Chicago, IL',
+  },
+  {
+    id: 5,
+    name: 'Emily Watson',
+    role: 'Mother of Three',
+    content: 'Finding safe, effective products for my children was always a challenge until I discovered PharmaPlus. Their baby care line is outstanding — completely organic, pediatrician-tested, and my kids actually enjoy taking their vitamins!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face',
+    location: 'Seattle, WA',
+  },
+  {
+    id: 6,
+    name: 'Michael Brooks',
+    role: 'Fitness Enthusiast',
+    content: 'PharmaPlus is the only place I trust for my training supplements. Their products are third-party tested, and their team helped me build a stack that truly supports my performance goals. Incredible results and fast delivery.',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face',
+    location: 'Miami, FL',
+  },
+];
